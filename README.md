@@ -1,8 +1,8 @@
-# 🚗 Predictive Model for Road Accident Severity Level Using Machine Learning
+# 🚗 Predictive Model for Road Accident Severity Level Using Machine Learning (🥈 2nd Place Winner)
 
 *🇹🇭 [คลิกที่นี่เพื่ออ่านเวอร์ชันภาษาไทย (Click here for Thai version)](#เวอร์ชันภาษาไทย-thai-version)*
 
-This repository contains the presentation slides for the research project: **"A Predictive Model for Road Accident Severity Level Using Machine Learning,"** presented at the **12th KKR-NCST National Conference**.
+This repository contains the presentation slides for the research project: **"A Predictive Model for Road Accident Severity Level Using Machine Learning,"** which was awarded **🥈 2nd Place** at the **12th KKR-NCST National Conference**.
 
 ## 🎯 Project Objective
 To study the key factors influencing the severity of road accidents and to develop a highly accurate Machine Learning model capable of predicting accident severity. This serves as a decision-support tool to optimize emergency medical services (EMS) and urban infrastructure planning.
@@ -35,7 +35,7 @@ The **Random Forest** model, operating in conjunction with **Random Over-Samplin
 
 # เวอร์ชันภาษาไทย (Thai Version)
 
-โปรเจกต์นี้คือผลงานวิจัยหัวข้อ **"A Predictive Model for Road Accident Severity Level Using Machine Learning"** ซึ่งนำเสนอใน **งานประชุมวิชาการระดับชาติด้านวิทยาศาสตร์และเทคโนโลยี ราชภัฏกรุงเก่า ครั้งที่ 12 (12th KKR-NCST)**
+โปรเจกต์นี้คือผลงานวิจัยหัวข้อ **"A Predictive Model for Road Accident Severity Level Using Machine Learning"** ซึ่งได้รับรางวัล **🥈 รองชนะเลิศอันดับ 1 (2nd Place)** ใน **งานประชุมวิชาการระดับชาติด้านวิทยาศาสตร์และเทคโนโลยี ราชภัฏกรุงเก่า ครั้งที่ 12 (12th KKR-NCST)**
 
 ## 🎯 วัตถุประสงค์
 เพื่อศึกษาปัจจัยที่มีอิทธิพลต่อระดับความรุนแรงของอุบัติเหตุทางถนน และพัฒนาโมเดล Machine Learning เพื่อพยากรณ์ความรุนแรงของอุบัติเหตุ โมเดลนี้สามารถนำไปใช้เป็นเครื่องมือช่วยตัดสินใจในการบริหารจัดการทีมแพทย์ฉุกเฉิน (EMS) และการวางผังเมืองอัจฉริยะ (Smart City)
