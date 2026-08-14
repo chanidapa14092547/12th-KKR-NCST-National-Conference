@@ -1,4 +1,4 @@
-#  Predictive Model for Road Accident Severity Level Using Machine Learning (🥈 2nd Place Winner)
+#  Predictive Model for Road Accident Severity Level Using Machine Learning (2nd Place Winner)
 
 *🇹🇭 [คลิกที่นี่เพื่ออ่านเวอร์ชันภาษาไทย (Click here for Thai version)](#เวอร์ชันภาษาไทย-thai-version)*
 
