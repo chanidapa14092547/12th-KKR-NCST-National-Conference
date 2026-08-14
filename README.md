@@ -27,7 +27,7 @@ The **Random Forest** model, operating in conjunction with **Random Over-Samplin
 - **F1-Score:** 79.67%
 - **Precision:** 79.43%
 
-## 📂 Repository Contents
+##  Repository Contents
 - `Predictive-Model-Road-Accident-Severity.pdf`: The complete slide deck presented at the 12th KKR-NCST National Conference, detailing the methodology, data pipeline, confusion matrices, and practical applications (e.g., Predictive Analytics Dashboard).
 
 ---
@@ -59,5 +59,5 @@ The **Random Forest** model, operating in conjunction with **Random Over-Samplin
 - **F1-Score:** 79.67%
 - **ความเที่ยงตรง (Precision):** 79.43%
 
-## 📂 ไฟล์ในโปรเจกต์
+##  ไฟล์ในโปรเจกต์
 - `Predictive-Model-Road-Accident-Severity.pdf`: สไลด์นำเสนองานวิจัยฉบับเต็มในงานประชุมวิชาการ 12th KKR-NCST ซึ่งอธิบายขั้นตอนตั้งแต่การทำ Data Preprocessing, การวัดผลด้วย Confusion Matrix ไปจนถึงการนำโมเดลไปใช้งานจริงบน Dashboard
