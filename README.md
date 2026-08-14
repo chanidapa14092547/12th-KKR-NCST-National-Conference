@@ -1,13 +1,13 @@
-# 🚗 Predictive Model for Road Accident Severity Level Using Machine Learning (🥈 2nd Place Winner)
+#  Predictive Model for Road Accident Severity Level Using Machine Learning (🥈 2nd Place Winner)
 
 *🇹🇭 [คลิกที่นี่เพื่ออ่านเวอร์ชันภาษาไทย (Click here for Thai version)](#เวอร์ชันภาษาไทย-thai-version)*
 
 This repository contains the presentation slides for the research project: **"A Predictive Model for Road Accident Severity Level Using Machine Learning,"** which was awarded **🥈 2nd Place** at the **12th KKR-NCST National Conference**.
 
-## 🎯 Project Objective
+##  Project Objective
 To study the key factors influencing the severity of road accidents and to develop a highly accurate Machine Learning model capable of predicting accident severity. This serves as a decision-support tool to optimize emergency medical services (EMS) and urban infrastructure planning.
 
-## 📊 Dataset & Preprocessing
+##  Dataset & Preprocessing
 - **Data Overview:** Analyzed 12,316 actual road accident incidents containing 27 independent variables (e.g., Driving Experience, Cause of Accident, Type of Vehicle).
 - **Data Transformation:** Applied Label Encoding for ordinal categorical variables.
 - **Handling Imbalanced Data:** Due to a severe class imbalance (Slight Injury vs. Fatal Injury), three data balancing techniques were applied: 
@@ -15,13 +15,13 @@ To study the key factors influencing the severity of road accidents and to devel
   - Random Over-Sampling (ROS)
   - Synthetic Minority Over-Sampling Technique (SMOTE)
 
-## 🤖 Machine Learning Models Evaluated
+## Machine Learning Models Evaluated
 The research utilized K-Fold Cross-Validation to train and evaluate three classification algorithms:
 1. Decision Tree
 2. XGBoost
 3. Random Forest
 
-## 🏆 Research Results
+##  Research Results
 The **Random Forest** model, operating in conjunction with **Random Over-Sampling (ROS)**, yielded the most effective performance. It successfully handled the complex, nonlinear relationships within the data.
 - **Accuracy:** 84.80%
 - **F1-Score:** 79.67%
@@ -37,23 +37,23 @@ The **Random Forest** model, operating in conjunction with **Random Over-Samplin
 
 โปรเจกต์นี้คือผลงานวิจัยหัวข้อ **"A Predictive Model for Road Accident Severity Level Using Machine Learning"** ซึ่งได้รับรางวัล **🥈 รองชนะเลิศอันดับ 1 (2nd Place)** ใน **งานประชุมวิชาการระดับชาติด้านวิทยาศาสตร์และเทคโนโลยี ราชภัฏกรุงเก่า ครั้งที่ 12 (12th KKR-NCST)**
 
-## 🎯 วัตถุประสงค์
+##  วัตถุประสงค์
 เพื่อศึกษาปัจจัยที่มีอิทธิพลต่อระดับความรุนแรงของอุบัติเหตุทางถนน และพัฒนาโมเดล Machine Learning เพื่อพยากรณ์ความรุนแรงของอุบัติเหตุ โมเดลนี้สามารถนำไปใช้เป็นเครื่องมือช่วยตัดสินใจในการบริหารจัดการทีมแพทย์ฉุกเฉิน (EMS) และการวางผังเมืองอัจฉริยะ (Smart City)
 
-## 📊 ข้อมูลและการทำความสะอาดข้อมูล (Preprocessing)
+##  ข้อมูลและการทำความสะอาดข้อมูล (Preprocessing)
 - **ภาพรวมข้อมูล:** วิเคราะห์ข้อมูลอุบัติเหตุที่เกิดขึ้นจริงจำนวน 12,316 รายการ โดยมีตัวแปรอิสระ 27 ตัว (เช่น ประสบการณ์ขับขี่, สาเหตุของอุบัติเหตุ, ประเภทยานพาหนะ)
 - **การจัดการข้อมูลที่ไม่สมดุล (Imbalanced Data):** เนื่องจากจำนวนผู้บาดเจ็บเล็กน้อยและผู้เสียชีวิตมีความต่างกันมาก จึงได้นำเทคนิคการปรับสมดุลข้อมูล 3 วิธีมาทดลองเปรียบเทียบ ได้แก่:
   - Random Under-Sampling (RUS)
   - Random Over-Sampling (ROS)
   - SMOTE (Synthetic Minority Over-Sampling Technique)
 
-## 🤖 โมเดล Machine Learning ที่ใช้ประเมิน
+##  โมเดล Machine Learning ที่ใช้ประเมิน
 งานวิจัยนี้ประเมินความแม่นยำด้วยวิธี K-Fold Cross-Validation โดยเปรียบเทียบอัลกอริทึม 3 รูปแบบ:
 1. Decision Tree
 2. XGBoost
 3. Random Forest
 
-## 🏆 ผลการวิจัย
+##  ผลการวิจัย
 โมเดล **Random Forest** ที่ใช้ร่วมกับเทคนิค **Random Over-Sampling (ROS)** ให้ประสิทธิภาพดีที่สุดในการทำนายผล
 - **ความแม่นยำ (Accuracy):** 84.80%
 - **F1-Score:** 79.67%
