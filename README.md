@@ -35,7 +35,7 @@ The **Random Forest** model, operating in conjunction with **Random Over-Samplin
 
 # เวอร์ชันภาษาไทย (Thai Version)
 
-โปรเจกต์นี้คือผลงานวิจัยหัวข้อ **"A Predictive Model for Road Accident Severity Level Using Machine Learning"** ซึ่งได้รับรางวัล **🥈 รองชนะเลิศอันดับ 1 (2nd Place)** ใน **งานประชุมวิชาการระดับชาติด้านวิทยาศาสตร์และเทคโนโลยี ราชภัฏกรุงเก่า ครั้งที่ 12 (12th KKR-NCST)**
+โปรเจกต์นี้คือผลงานวิจัยหัวข้อ **"A Predictive Model for Road Accident Severity Level Using Machine Learning"** ซึ่งได้รับรางวัล ** รองชนะเลิศอันดับ 1 (2nd Place)** ใน **งานประชุมวิชาการระดับชาติด้านวิทยาศาสตร์และเทคโนโลยี ราชภัฏกรุงเก่า ครั้งที่ 12 (12th KKR-NCST)**
 
 ##  วัตถุประสงค์
 เพื่อศึกษาปัจจัยที่มีอิทธิพลต่อระดับความรุนแรงของอุบัติเหตุทางถนน และพัฒนาโมเดล Machine Learning เพื่อพยากรณ์ความรุนแรงของอุบัติเหตุ โมเดลนี้สามารถนำไปใช้เป็นเครื่องมือช่วยตัดสินใจในการบริหารจัดการทีมแพทย์ฉุกเฉิน (EMS) และการวางผังเมืองอัจฉริยะ (Smart City)
