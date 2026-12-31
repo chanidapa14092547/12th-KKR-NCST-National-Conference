@@ -31,6 +31,11 @@ The **Random Forest** model, operating in conjunction with **Random Over-Samplin
 
 ##  Repository Contents
 - `Predictive-Model-Road-Accident-Severity.pdf`: The complete slide deck presented at the 12th KKR-NCST National Conference, detailing the methodology, data pipeline, confusion matrices, and practical applications (e.g., Predictive Analytics Dashboard).
+- [`12th-KKR-NCST-2nd-Place-Certificate.pdf`](./12th-KKR-NCST-2nd-Place-Certificate.pdf): Official 2nd Place Winner certificate (Student Oral Presentation — Engineering, Industrial Innovation, Computer & Digital Technology) from the 12th KKR-NCST National Conference (29–30 June 2026).
+
+## 🥈 Award Certificate
+
+![2nd Place Award Certificate - 12th KKR-NCST National Conference](./12th-KKR-NCST-2nd-Place-Certificate.png)
 
 ---
 ---
@@ -65,3 +70,8 @@ The **Random Forest** model, operating in conjunction with **Random Over-Samplin
 
 ##  ไฟล์ในโปรเจกต์
 - `Predictive-Model-Road-Accident-Severity.pdf`: สไลด์นำเสนองานวิจัยฉบับเต็มในงานประชุมวิชาการ 12th KKR-NCST ซึ่งอธิบายขั้นตอนตั้งแต่การทำ Data Preprocessing, การวัดผลด้วย Confusion Matrix ไปจนถึงการนำโมเดลไปใช้งานจริงบน Dashboard
+- [`12th-KKR-NCST-2nd-Place-Certificate.pdf`](./12th-KKR-NCST-2nd-Place-Certificate.pdf): เกียรติบัตรรางวัลรองชนะเลิศอันดับ 1 การนำเสนอผลงานวิจัยในรูปแบบบรรยาย ระดับนักศึกษา (ด้านวิศวกรรมศาสตร์และนวัตกรรมอุตสาหกรรม และคอมพิวเตอร์และเทคโนโลยีดิจิทัล) งานประชุมวิชาการระดับชาติ 12th KKR-NCST (29–30 มิถุนายน 2569)
+
+## 🥈 เกียรติบัตรรางวัล
+
+![เกียรติบัตรรางวัลรองชนะเลิศอันดับ 1 - 12th KKR-NCST](./12th-KKR-NCST-2nd-Place-Certificate.png)
